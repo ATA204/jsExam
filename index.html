@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js exam</title>
+
+    <style>
+        .d-none {
+            display: none;
+        }
+
+        h1 {
+            text-align: center;
+
+        }
+
+        .Question {
+            border: 1px solid black;
+            margin: 20px;
+            padding: 10px;
+            border-radius: 10px;
+            background-color: #f0f0f0;
+        }
+
+        .SubmitBtn {
+            padding: 10px 15px;
+            border-radius: 15px;
+            margin: auto;
+            display: block;
+            cursor: pointer;
+        }
+
+        #Score {
+            width: 80%;
+            text-align: center;
+            margin: 50px auto;
+            border-radius: 20px;
+            background-color: #f0f0f0;
+            padding: 30px 20px;
+
+        }
+
+        #time {
+            display: block;
+            margin: auto;
+            text-align: center;
+        }
+
+        #timer {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <h1>Here is your exam</h1>
+    <div id="time">
+        Time Remaining: <span id="timer"></span>
+    </div>
+
+    <div id="Exam">
+        <form id="examForm">
+            <div id="Questions">
+
+            </div>
+            <button type="submit" class="SubmitBtn">Submit</button>
+        </form>
+    </div>
+
+    <div id="Score" class="d-none">
+
+
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
